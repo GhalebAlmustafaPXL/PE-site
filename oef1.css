@@ -1,0 +1,166 @@
+/*  Naam: Ghaleb Almustafa */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding-bottom: 30px; 
+}
+
+header, nav, main {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    padding-top: 25px;
+    position: relative;
+    height: 120px;
+    text-align: center;
+}
+
+header img.logo {
+    position: absolute;
+    left: 0;
+    top: 10px;  
+    border: 3px solid gray;
+    border-radius: 15px;
+    width: 100px;
+}
+
+header .search {
+    position: absolute;
+    right: 0;
+    top: 10px;
+    font-size: 4em;
+    padding: 10px;
+    background-color: lightgray;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 100px;
+    height: 100px;
+}
+
+nav {
+    gap: 5px;
+    margin-bottom: 10px;
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    padding: 15px 0;
+    display: flex;
+}
+
+nav a {
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 5px 10px;
+    color: black;
+    border: 1px solid gray;
+}
+
+nav a:hover {
+    background-color: lightgray;
+}
+
+.games {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    display: flex;
+}
+
+.games article {
+    width: 20%;
+}
+
+.games article img {
+    display: block;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    
+}
+    
+.games article figure {
+    margin: 0;
+    position: relative;
+}
+
+.games article .stars {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    color: white;
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 5px black;
+}
+
+footer {
+    width: 100%;
+    position: fixed; 
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    left: 0;
+}
+
+@media screen and (max-width: 1200px) {
+    header, nav, main {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    nav a {
+        text-align: center;
+        flex-grow: 1;
+    }
+
+    .games article {
+        width: 50%;
+        margin-bottom: 15px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    header, footer {
+        display: none;
+    }
+
+    nav {
+        border: none;
+        flex-direction: column; 
+       
+    }
+
+    nav a {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    .games article {
+        width: 100%;
+        margin-bottom: 30px;
+        border-bottom: 1px solid lightgray;
+        padding-bottom: 20px;
+    }
+
+    .games article figure {
+        margin-right: 15px;
+        margin-bottom: 10px;
+        float: left;
+        width: 150px;
+    }
+
+    .games article .stars {
+        font-size: 1rem;
+    }
+
+    .games article::after {
+        display: table;
+        clear: both;
+    }
+}

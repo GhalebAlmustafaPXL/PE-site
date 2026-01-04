@@ -1,0 +1,53 @@
+/*  Naam: Ghaleb Almustafa
+*/
+
+.gridform {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 10px;
+  max-width: 500px;
+}
+
+.gridform label {
+  font-weight: bold;
+}
+
+.start-tijdsduur-input {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.submitbutton {
+  grid-column: span 2;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+}
+
+.gridform textarea {
+  height: 120px;
+  width: 495px;
+}
+
+.stars label {
+  font-weight: normal;
+}
+
+.title {
+  margin-top: 20px;
+}
+.image1 {
+  width: 150px;
+  margin-left: 350px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.gridform textarea {
+  grid-column: span 2;
+  height: 120px;
+}

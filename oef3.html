@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Oef3</title>
+    <link href="css/oef3.css" rel="stylesheet" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta charset="utf-8" />
+  </head>
+  <body>
+    <div>
+      <h3 class="title">Spel-sessie Wingspan</h3>
+      <img class="image1" src="images/1.jpeg" alt="wingspan foto" />
+    </div>
+
+    <form action="verwerk.html" class="gridform">
+      <label for="Datum">Datum:</label>
+      <input type="date" id="Datum" name="Datum" required />
+
+      <label for="Start">Start:</label>
+      <div class="start-tijdsduur-input">
+        <input type="number" id="Start" name="Start" min="0" max="23" />
+        <label for="Tijdsduur">Tijdsuur:</label>
+        <input type="number" id="Tijdsuur" name="Tijdsuur" min="1" max="12" />
+      </div>
+
+      <label for="Email">E-mail:</label>
+      <input type="email" id="Email" name="Email" required />
+
+      <label for="Complexiteit">Complexiteit:</label>
+      <input
+        type="range"
+        id="Complexiteit"
+        name="Complexiteit"
+        min="1"
+        max="10"
+      />
+
+      <label for="Geluk">Geluk:</label>
+      <input type="range" id="Geluk" name="Geluk" min="1" max="10" />
+
+      <label for="Stratgeie">Stratgeie:</label>
+      <input type="range" id="Stratgeie" name="Stratgeie" min="1" max="10" />
+
+      <label for="Beschrijving">Beschrijving:</label>
+      <textarea id="Beschrijving" name="Beschrijving"></textarea>
+
+      <label for="AantalSterren">Aantal sterren:</label>
+      <div class="stars">
+        <label><input type="radio" name="AantalSterren" /> &star;</label>
+        <label><input type="radio" name="AantalSterren" /> &star;&star;</label>
+        <label
+          ><input type="radio" name="AantalSterren" /> &star;&star;&star;</label
+        >
+        <label
+          ><input type="radio" name="AantalSterren" />
+          &star;&star;&star;&star;</label
+        >
+      </div>
+
+      <button type="submit" class="submitbutton">Bewaar</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+/*  Naam: Ghaleb Almustafa 1PBTINH
+*/
+
+* {
+  font-family: serif;
+  box-sizing: border-box;
+}
+
+table {
+  width: 800px;
+}
+
+th,
+td {
+  border: 4px solid black;
+  text-align: center;
+  padding: 8px;
+}
+
+td {
+  font-family: monospace;
+}
+
+/* top row (domino + resultaten) */
+tr:nth-child(1) th {
+  background-color: rgb(105, 103, 103);
+  color: white;
+}
+
+/* tweede header row (top speler 1-5) */
+thead tr:nth-child(2) th {
+  background-color: rgb(213, 213, 213);
+  color: black;
+}
+
+/* spelers namen links */
+tbody th:nth-child(2),
+tbody th:nth-child(1) {
+  background-color: rgb(213, 213, 213);
+  color: black;
+}
+
+/* jaar */
+tbody th[rowspan] {
+  background-color: rgb(105, 103, 103);
+  color: white;
+}
+
+/* de empty vakken */
+tbody tr:nth-child(2) td:nth-child(2),
+tbody tr:nth-child(3) td:nth-child(3),
+tbody tr:nth-child(4) td:nth-child(4),
+tbody tr:nth-child(5) td:nth-child(5),
+tbody tr:nth-child(6) td:nth-child(6) {
+  background-color: rgb(213, 213, 213);
+}
+
+/* size van dominos */
+thead th[rowspan] {
+  font-size: 60px;
+}
